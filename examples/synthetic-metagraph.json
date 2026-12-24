@@ -1,0 +1,1225 @@
+{
+  "netuid": 999,
+  "name": "SYNTHETIC-EXAMPLE (not a real subnet)",
+  "network": "example",
+  "tempo": 360,
+  "current_block": 5000000,
+  "neurons": [
+    {
+      "uid": 0,
+      "hotkey": "5SyntheticHotkey000xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey000xxxxxxxxxxxxxxxxx",
+      "total_stake": 8160.48,
+      "incentive": 0,
+      "dividends": 0.0038,
+      "emission": 0.6432,
+      "trust": 0.6893,
+      "consensus": 0.8682,
+      "rank": 0.0677,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999956,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 1,
+      "hotkey": "5SyntheticHotkey001xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey000xxxxxxxxxxxxxxxxx",
+      "total_stake": 7142.4,
+      "incentive": 0,
+      "dividends": 0.0048,
+      "emission": 0.1968,
+      "trust": 0.6931,
+      "consensus": 0.801,
+      "rank": 0.0561,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999721,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 2,
+      "hotkey": "5SyntheticHotkey002xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey000xxxxxxxxxxxxxxxxx",
+      "total_stake": 4351.2,
+      "incentive": 0,
+      "dividends": 0.0674,
+      "emission": 0.652,
+      "trust": 0.9477,
+      "consensus": 0.8794,
+      "rank": 0.016,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999858,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 3,
+      "hotkey": "5SyntheticHotkey003xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey001xxxxxxxxxxxxxxxxx",
+      "total_stake": 1351.89,
+      "incentive": 0,
+      "dividends": 0.1436,
+      "emission": 0.8207,
+      "trust": 0.6371,
+      "consensus": 0.5484,
+      "rank": 0.0847,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999978,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 4,
+      "hotkey": "5SyntheticHotkey004xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey001xxxxxxxxxxxxxxxxx",
+      "total_stake": 10466.72,
+      "incentive": 0,
+      "dividends": 0.0804,
+      "emission": 7.2324,
+      "trust": 0.7514,
+      "consensus": 0.776,
+      "rank": 0.0829,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999815,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 5,
+      "hotkey": "5SyntheticHotkey005xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey001xxxxxxxxxxxxxxxxx",
+      "total_stake": 6889.73,
+      "incentive": 0,
+      "dividends": 0.1057,
+      "emission": 0.0938,
+      "trust": 0.6912,
+      "consensus": 0.6447,
+      "rank": 0.008,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999949,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 6,
+      "hotkey": "5SyntheticHotkey006xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey002xxxxxxxxxxxxxxxxx",
+      "total_stake": 3825.92,
+      "incentive": 0,
+      "dividends": 0.068,
+      "emission": 3.5929,
+      "trust": 0.6651,
+      "consensus": 0.6776,
+      "rank": 0.067,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999964,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 7,
+      "hotkey": "5SyntheticHotkey007xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey002xxxxxxxxxxxxxxxxx",
+      "total_stake": 7515.06,
+      "incentive": 0,
+      "dividends": 0.0257,
+      "emission": 2.6122,
+      "trust": 0.6654,
+      "consensus": 0.6897,
+      "rank": 0.099,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999715,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 8,
+      "hotkey": "5SyntheticHotkey008xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey002xxxxxxxxxxxxxxxxx",
+      "total_stake": 1983.74,
+      "incentive": 0,
+      "dividends": 0.0486,
+      "emission": 2.9247,
+      "trust": 0.6224,
+      "consensus": 0.9109,
+      "rank": 0.0805,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999967,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 9,
+      "hotkey": "5SyntheticHotkey009xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey003xxxxxxxxxxxxxxxxx",
+      "total_stake": 1895.74,
+      "incentive": 0,
+      "dividends": 0.1414,
+      "emission": 4.1809,
+      "trust": 0.7259,
+      "consensus": 0.8277,
+      "rank": 0.0396,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 4999766,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 10,
+      "hotkey": "5SyntheticHotkey010xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey003xxxxxxxxxxxxxxxxx",
+      "total_stake": 46.25,
+      "incentive": 0.003,
+      "dividends": 0,
+      "emission": 2.7329,
+      "trust": 0.8156,
+      "consensus": 0.8735,
+      "rank": 0.0428,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999815,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 11,
+      "hotkey": "5SyntheticHotkey011xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey003xxxxxxxxxxxxxxxxx",
+      "total_stake": 1801.99,
+      "incentive": 0.0142,
+      "dividends": 0,
+      "emission": 0.1906,
+      "trust": 0.6188,
+      "consensus": 0.5548,
+      "rank": 0.0627,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999784,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 12,
+      "hotkey": "5SyntheticHotkey012xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey004xxxxxxxxxxxxxxxxx",
+      "total_stake": 145.73,
+      "incentive": 0.0181,
+      "dividends": 0,
+      "emission": 1.2624,
+      "trust": 0.7006,
+      "consensus": 0.7766,
+      "rank": 0.0942,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999942,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 13,
+      "hotkey": "5SyntheticHotkey013xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey004xxxxxxxxxxxxxxxxx",
+      "total_stake": 230.99,
+      "incentive": 0.0062,
+      "dividends": 0,
+      "emission": 2.0487,
+      "trust": 0.6446,
+      "consensus": 0.7174,
+      "rank": 0.0454,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999866,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 14,
+      "hotkey": "5SyntheticHotkey014xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey004xxxxxxxxxxxxxxxxx",
+      "total_stake": 430.6,
+      "incentive": 0.0142,
+      "dividends": 0,
+      "emission": 0.225,
+      "trust": 0.8501,
+      "consensus": 0.9208,
+      "rank": 0.0508,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999809,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 15,
+      "hotkey": "5SyntheticHotkey015xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey005xxxxxxxxxxxxxxxxx",
+      "total_stake": 232.55,
+      "incentive": 0.0302,
+      "dividends": 0,
+      "emission": 1.5116,
+      "trust": 0.6002,
+      "consensus": 0.6621,
+      "rank": 0.0019,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999843,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 16,
+      "hotkey": "5SyntheticHotkey016xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey005xxxxxxxxxxxxxxxxx",
+      "total_stake": 82.68,
+      "incentive": 0.0168,
+      "dividends": 0,
+      "emission": 0.1641,
+      "trust": 0.8928,
+      "consensus": 0.908,
+      "rank": 0.0978,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999936,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 17,
+      "hotkey": "5SyntheticHotkey017xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey005xxxxxxxxxxxxxxxxx",
+      "total_stake": 193.47,
+      "incentive": 0.016,
+      "dividends": 0,
+      "emission": 0.6159,
+      "trust": 0.949,
+      "consensus": 0.7116,
+      "rank": 0.0212,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999898,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 18,
+      "hotkey": "5SyntheticHotkey018xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey006xxxxxxxxxxxxxxxxx",
+      "total_stake": 152.74,
+      "incentive": 0.0223,
+      "dividends": 0,
+      "emission": 0.935,
+      "trust": 0.9598,
+      "consensus": 0.7257,
+      "rank": 0.0248,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 4999990,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 19,
+      "hotkey": "5SyntheticHotkey019xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey006xxxxxxxxxxxxxxxxx",
+      "total_stake": 78.45,
+      "incentive": 0.005,
+      "dividends": 0,
+      "emission": 0.1473,
+      "trust": 0.8524,
+      "consensus": 0.6145,
+      "rank": 0.0905,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999964,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 20,
+      "hotkey": "5SyntheticHotkey020xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey006xxxxxxxxxxxxxxxxx",
+      "total_stake": 97.92,
+      "incentive": 0.0133,
+      "dividends": 0,
+      "emission": 1.5497,
+      "trust": 0.8893,
+      "consensus": 0.9412,
+      "rank": 0.0576,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999758,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 21,
+      "hotkey": "5SyntheticHotkey021xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey007xxxxxxxxxxxxxxxxx",
+      "total_stake": 63.37,
+      "incentive": 0.002,
+      "dividends": 0,
+      "emission": 1.1279,
+      "trust": 0.7694,
+      "consensus": 0.7335,
+      "rank": 0.0729,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999950,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 22,
+      "hotkey": "5SyntheticHotkey022xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey007xxxxxxxxxxxxxxxxx",
+      "total_stake": 390.82,
+      "incentive": 0.0322,
+      "dividends": 0,
+      "emission": 0.2314,
+      "trust": 0.6766,
+      "consensus": 0.7681,
+      "rank": 0.014,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999764,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 23,
+      "hotkey": "5SyntheticHotkey023xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey007xxxxxxxxxxxxxxxxx",
+      "total_stake": 770.22,
+      "incentive": 0.0117,
+      "dividends": 0,
+      "emission": 3.9516,
+      "trust": 0.8201,
+      "consensus": 0.5253,
+      "rank": 0.0999,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999953,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 24,
+      "hotkey": "5SyntheticHotkey024xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey008xxxxxxxxxxxxxxxxx",
+      "total_stake": 566.54,
+      "incentive": 0.0036,
+      "dividends": 0,
+      "emission": 1.3297,
+      "trust": 0.6855,
+      "consensus": 0.7005,
+      "rank": 0.0059,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999801,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 25,
+      "hotkey": "5SyntheticHotkey025xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey008xxxxxxxxxxxxxxxxx",
+      "total_stake": 459.84,
+      "incentive": 0.0121,
+      "dividends": 0,
+      "emission": 1.0999,
+      "trust": 0.9829,
+      "consensus": 0.9977,
+      "rank": 0.0556,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999921,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 26,
+      "hotkey": "5SyntheticHotkey026xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey008xxxxxxxxxxxxxxxxx",
+      "total_stake": 73.66,
+      "incentive": 0.0012,
+      "dividends": 0,
+      "emission": 2.6616,
+      "trust": 0.6244,
+      "consensus": 0.6568,
+      "rank": 0.005,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999729,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 27,
+      "hotkey": "5SyntheticHotkey027xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey009xxxxxxxxxxxxxxxxx",
+      "total_stake": 971.56,
+      "incentive": 0.0017,
+      "dividends": 0,
+      "emission": 0.4112,
+      "trust": 0.838,
+      "consensus": 0.8376,
+      "rank": 0.0235,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999709,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 28,
+      "hotkey": "5SyntheticHotkey028xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey009xxxxxxxxxxxxxxxxx",
+      "total_stake": 270.8,
+      "incentive": 0.0193,
+      "dividends": 0,
+      "emission": 1.0868,
+      "trust": 0.8335,
+      "consensus": 0.7614,
+      "rank": 0.0935,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999840,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 29,
+      "hotkey": "5SyntheticHotkey029xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey009xxxxxxxxxxxxxxxxx",
+      "total_stake": 151.15,
+      "incentive": 0.0223,
+      "dividends": 0,
+      "emission": 0.7133,
+      "trust": 0.7265,
+      "consensus": 0.8759,
+      "rank": 0.0073,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999712,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 30,
+      "hotkey": "5SyntheticHotkey030xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey010xxxxxxxxxxxxxxxxx",
+      "total_stake": 22.82,
+      "incentive": 0.0048,
+      "dividends": 0,
+      "emission": 0.6163,
+      "trust": 0.9733,
+      "consensus": 0.9404,
+      "rank": 0.0879,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999920,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 31,
+      "hotkey": "5SyntheticHotkey031xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey010xxxxxxxxxxxxxxxxx",
+      "total_stake": 235.06,
+      "incentive": 0.0072,
+      "dividends": 0,
+      "emission": 8.2521,
+      "trust": 0.9228,
+      "consensus": 0.7645,
+      "rank": 0.0668,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999947,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 32,
+      "hotkey": "5SyntheticHotkey032xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey010xxxxxxxxxxxxxxxxx",
+      "total_stake": 43.26,
+      "incentive": 0.0025,
+      "dividends": 0,
+      "emission": 0.2264,
+      "trust": 0.8213,
+      "consensus": 0.6362,
+      "rank": 0.0605,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999896,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 33,
+      "hotkey": "5SyntheticHotkey033xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey011xxxxxxxxxxxxxxxxx",
+      "total_stake": 575.02,
+      "incentive": 0.0141,
+      "dividends": 0,
+      "emission": 0.5784,
+      "trust": 0.9633,
+      "consensus": 0.5254,
+      "rank": 0.0634,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999978,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 34,
+      "hotkey": "5SyntheticHotkey034xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey011xxxxxxxxxxxxxxxxx",
+      "total_stake": 442.37,
+      "incentive": 0.0203,
+      "dividends": 0,
+      "emission": 0.6075,
+      "trust": 0.8965,
+      "consensus": 0.7758,
+      "rank": 0.0428,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 4999962,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 35,
+      "hotkey": "5SyntheticHotkey035xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey011xxxxxxxxxxxxxxxxx",
+      "total_stake": 352.34,
+      "incentive": 0.0032,
+      "dividends": 0,
+      "emission": 0.0734,
+      "trust": 0.7477,
+      "consensus": 0.7763,
+      "rank": 0.043,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 4999814,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 36,
+      "hotkey": "5SyntheticHotkey036xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey012xxxxxxxxxxxxxxxxx",
+      "total_stake": 477.07,
+      "incentive": 0.0394,
+      "dividends": 0,
+      "emission": 4.5838,
+      "trust": 0.684,
+      "consensus": 0.6248,
+      "rank": 0.0103,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999792,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 37,
+      "hotkey": "5SyntheticHotkey037xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey012xxxxxxxxxxxxxxxxx",
+      "total_stake": 415.26,
+      "incentive": 0.052,
+      "dividends": 0,
+      "emission": 0.5403,
+      "trust": 0.665,
+      "consensus": 0.8999,
+      "rank": 0.0177,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999909,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 38,
+      "hotkey": "5SyntheticHotkey038xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey012xxxxxxxxxxxxxxxxx",
+      "total_stake": 121.12,
+      "incentive": 0.0534,
+      "dividends": 0,
+      "emission": 3.2414,
+      "trust": 0.9456,
+      "consensus": 0.9054,
+      "rank": 0.0267,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999945,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 39,
+      "hotkey": "5SyntheticHotkey039xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey013xxxxxxxxxxxxxxxxx",
+      "total_stake": 11.85,
+      "incentive": 0.0127,
+      "dividends": 0,
+      "emission": 0.4452,
+      "trust": 0.9674,
+      "consensus": 0.6748,
+      "rank": 0.0821,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999886,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 40,
+      "hotkey": "5SyntheticHotkey040xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey013xxxxxxxxxxxxxxxxx",
+      "total_stake": 64.38,
+      "incentive": 0.008,
+      "dividends": 0,
+      "emission": 3.9954,
+      "trust": 0.9868,
+      "consensus": 0.6396,
+      "rank": 0.0641,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999726,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 41,
+      "hotkey": "5SyntheticHotkey041xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey013xxxxxxxxxxxxxxxxx",
+      "total_stake": 8.4,
+      "incentive": 0.0419,
+      "dividends": 0,
+      "emission": 0.6055,
+      "trust": 0.8322,
+      "consensus": 0.9918,
+      "rank": 0.0038,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999824,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 42,
+      "hotkey": "5SyntheticHotkey042xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey014xxxxxxxxxxxxxxxxx",
+      "total_stake": 112.92,
+      "incentive": 0.0186,
+      "dividends": 0,
+      "emission": 1.4325,
+      "trust": 0.7541,
+      "consensus": 0.7883,
+      "rank": 0.0255,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 5000000,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 43,
+      "hotkey": "5SyntheticHotkey043xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey014xxxxxxxxxxxxxxxxx",
+      "total_stake": 492.76,
+      "incentive": 0.0232,
+      "dividends": 0,
+      "emission": 5.6356,
+      "trust": 0.8948,
+      "consensus": 0.5985,
+      "rank": 0.0431,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999831,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 44,
+      "hotkey": "5SyntheticHotkey044xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey014xxxxxxxxxxxxxxxxx",
+      "total_stake": 326.65,
+      "incentive": 0.0027,
+      "dividends": 0,
+      "emission": 4.6061,
+      "trust": 0.8028,
+      "consensus": 0.8334,
+      "rank": 0.0326,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999717,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 45,
+      "hotkey": "5SyntheticHotkey045xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey015xxxxxxxxxxxxxxxxx",
+      "total_stake": 163.65,
+      "incentive": 0.0564,
+      "dividends": 0,
+      "emission": 2.2622,
+      "trust": 0.9611,
+      "consensus": 0.8078,
+      "rank": 0.0301,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 5000000,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 46,
+      "hotkey": "5SyntheticHotkey046xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey015xxxxxxxxxxxxxxxxx",
+      "total_stake": 70.79,
+      "incentive": 0.0308,
+      "dividends": 0,
+      "emission": 1.8662,
+      "trust": 0.7289,
+      "consensus": 0.7209,
+      "rank": 0.0676,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999914,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 47,
+      "hotkey": "5SyntheticHotkey047xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey015xxxxxxxxxxxxxxxxx",
+      "total_stake": 100.13,
+      "incentive": 0.0218,
+      "dividends": 0,
+      "emission": 1.9313,
+      "trust": 0.6374,
+      "consensus": 0.976,
+      "rank": 0.0235,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999899,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 48,
+      "hotkey": "5SyntheticHotkey048xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey016xxxxxxxxxxxxxxxxx",
+      "total_stake": 14.19,
+      "incentive": 0.0826,
+      "dividends": 0,
+      "emission": 1.8898,
+      "trust": 0.9074,
+      "consensus": 0.7277,
+      "rank": 0.0886,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999804,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 49,
+      "hotkey": "5SyntheticHotkey049xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey016xxxxxxxxxxxxxxxxx",
+      "total_stake": 83.91,
+      "incentive": 0.0213,
+      "dividends": 0,
+      "emission": 0.0111,
+      "trust": 0.9004,
+      "consensus": 0.885,
+      "rank": 0.0107,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999910,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 50,
+      "hotkey": "5SyntheticHotkey050xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey016xxxxxxxxxxxxxxxxx",
+      "total_stake": 357.13,
+      "incentive": 0.0125,
+      "dividends": 0,
+      "emission": 1.6302,
+      "trust": 0.967,
+      "consensus": 0.5607,
+      "rank": 0.0133,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999729,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 51,
+      "hotkey": "5SyntheticHotkey051xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey017xxxxxxxxxxxxxxxxx",
+      "total_stake": 271.5,
+      "incentive": 0.0599,
+      "dividends": 0,
+      "emission": 4.4406,
+      "trust": 0.8451,
+      "consensus": 0.8596,
+      "rank": 0.0505,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999720,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 52,
+      "hotkey": "5SyntheticHotkey052xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey017xxxxxxxxxxxxxxxxx",
+      "total_stake": 52.01,
+      "incentive": 0.0395,
+      "dividends": 0,
+      "emission": 1.1959,
+      "trust": 0.9007,
+      "consensus": 0.9199,
+      "rank": 0.0277,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999752,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 53,
+      "hotkey": "5SyntheticHotkey053xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey017xxxxxxxxxxxxxxxxx",
+      "total_stake": 96.31,
+      "incentive": 0.0016,
+      "dividends": 0,
+      "emission": 0.673,
+      "trust": 0.7087,
+      "consensus": 0.6599,
+      "rank": 0.054,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999882,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 54,
+      "hotkey": "5SyntheticHotkey054xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey018xxxxxxxxxxxxxxxxx",
+      "total_stake": 49.75,
+      "incentive": 0.0048,
+      "dividends": 0,
+      "emission": 1.0718,
+      "trust": 0.7324,
+      "consensus": 0.733,
+      "rank": 0.0062,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999801,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 55,
+      "hotkey": "5SyntheticHotkey055xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey018xxxxxxxxxxxxxxxxx",
+      "total_stake": 263.18,
+      "incentive": 0.0238,
+      "dividends": 0,
+      "emission": 3.8861,
+      "trust": 0.9062,
+      "consensus": 0.6902,
+      "rank": 0.0006,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999801,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 56,
+      "hotkey": "5SyntheticHotkey056xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey018xxxxxxxxxxxxxxxxx",
+      "total_stake": 920.04,
+      "incentive": 0.0109,
+      "dividends": 0,
+      "emission": 2.7528,
+      "trust": 0.8185,
+      "consensus": 0.8016,
+      "rank": 0.0221,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999777,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 57,
+      "hotkey": "5SyntheticHotkey057xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey019xxxxxxxxxxxxxxxxx",
+      "total_stake": 147.73,
+      "incentive": 0.0221,
+      "dividends": 0,
+      "emission": 3.2004,
+      "trust": 0.8897,
+      "consensus": 0.9203,
+      "rank": 0.092,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999727,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 58,
+      "hotkey": "5SyntheticHotkey058xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey019xxxxxxxxxxxxxxxxx",
+      "total_stake": 150.27,
+      "incentive": 0.0166,
+      "dividends": 0,
+      "emission": 0.055,
+      "trust": 0.8571,
+      "consensus": 0.5678,
+      "rank": 0.0462,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 4999806,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 59,
+      "hotkey": "5SyntheticHotkey059xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey019xxxxxxxxxxxxxxxxx",
+      "total_stake": 181.93,
+      "incentive": 0.0082,
+      "dividends": 0,
+      "emission": 4.2345,
+      "trust": 0.7113,
+      "consensus": 0.9756,
+      "rank": 0.0422,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999760,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 60,
+      "hotkey": "5SyntheticHotkey060xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey020xxxxxxxxxxxxxxxxx",
+      "total_stake": 232.58,
+      "incentive": 0.1858,
+      "dividends": 0,
+      "emission": 0.8614,
+      "trust": 0.8601,
+      "consensus": 0.8906,
+      "rank": 0.0652,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999874,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 61,
+      "hotkey": "5SyntheticHotkey061xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey020xxxxxxxxxxxxxxxxx",
+      "total_stake": 6.18,
+      "incentive": 0.0033,
+      "dividends": 0,
+      "emission": 0.2699,
+      "trust": 0.8678,
+      "consensus": 0.782,
+      "rank": 0.0218,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999812,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 62,
+      "hotkey": "5SyntheticHotkey062xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey020xxxxxxxxxxxxxxxxx",
+      "total_stake": 280.37,
+      "incentive": 0.0276,
+      "dividends": 0,
+      "emission": 0.2433,
+      "trust": 0.9277,
+      "consensus": 0.9824,
+      "rank": 0.0108,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 4999841,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    },
+    {
+      "uid": 63,
+      "hotkey": "5SyntheticHotkey063xxxxxxxxxxxxxxxxxxxx",
+      "coldkey": "5SyntheticColdkey021xxxxxxxxxxxxxxxxx",
+      "total_stake": 715.88,
+      "incentive": 0.0094,
+      "dividends": 0,
+      "emission": 5.6765,
+      "trust": 0.6793,
+      "consensus": 0.796,
+      "rank": 0.0831,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 4999846,
+      "axon": {
+        "ip": "203.0.113.10",
+        "port": 8091
+      }
+    }
+  ]
+}

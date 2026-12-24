@@ -1,0 +1,134 @@
+{
+  "netuid": 998,
+  "name": "SYNTHETIC-UNHEALTHY",
+  "tempo": 360,
+  "current_block": 5000,
+  "neurons": [
+    {
+      "uid": 0,
+      "hotkey": "5BadV",
+      "coldkey": "5BadC",
+      "total_stake": 100000,
+      "incentive": 0,
+      "validator_permit": true,
+      "active": true,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 1,
+      "hotkey": "5Bad1",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.9,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 2,
+      "hotkey": "5Bad2",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.0,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 3,
+      "hotkey": "5Bad3",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.0,
+      "validator_permit": false,
+      "active": true,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 4,
+      "hotkey": "5Bad4",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.0,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 5,
+      "hotkey": "5Bad5",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.0,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 6,
+      "hotkey": "5Bad6",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.0,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 7,
+      "hotkey": "5Bad7",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.0,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    },
+    {
+      "uid": 8,
+      "hotkey": "5Bad8",
+      "coldkey": "5BadC",
+      "total_stake": 10,
+      "incentive": 0.0,
+      "validator_permit": false,
+      "active": false,
+      "last_update": 1000,
+      "axon": {
+        "ip": "0.0.0.0",
+        "port": 0
+      }
+    }
+  ]
+}
